@@ -11,7 +11,7 @@ namespace TestGIitHubRepositoryProject
     {
         protected void Page_Load(object sender, EventArgs e)
         {
-
+              console.writeline("Hi Kavitha");
         }
 
         protected void btnRegister_Click(object sender, EventArgs e)
