@@ -74,9 +74,10 @@
 </head>
 <body>
     <form id="form1" runat="server">
+        <center><asp:Label ID="Label1" runat="server" Text="HI KAVITHA" ForeColor="#006600" Font-Bold="true" Font-Size="XX-Large"></asp:Label></center>
     <div class="card">
             <h2>Create an Account</h2>
-
+            
             <asp:Label ID="lblMessage" runat="server" CssClass="success" Visible="false"></asp:Label>
 
             <div class="form-group">
